@@ -1,1 +1,1 @@
-# PiPaper - config.yml
+# config.yml

@@ -15,3 +15,12 @@ papers:
     commands:
       - heal {sender}
 ```
+
+### Parameters
+**papers**: List of papers. You can add papers from this section.
+**displayName**: In-game display name of paper item. It can be colored.
+**lores**: List of lores. They are paper descriptions. It can be colored.
+**commands:** Command list what will be executed when player interacts with paper.
+
+### Placeholders
+**{sender}** -> Player who interacts with paper.

@@ -1,5 +1,8 @@
 ### Example **config.yml** File:
 ```yaml
+settings:
+  interactType: right
+
 papers:
   example-paper:
     displayName: "&eExample Paper"
@@ -8,7 +11,7 @@ papers:
       - '&bRight click to air with me!'
       - '&euForge!'
     commands:
-      - eco give {sender} 1000
+      - eco give {player} 1000
   healer:
     displayName: "&cHeal!"
     removeAfterUse: false
@@ -19,6 +22,9 @@ papers:
 ```
 
 ### Parameters
+#### Settings
+**interactType**: Type of paper interaction. Allowed parameters are: (right, left, both)
+#### Papers
 **papers**: List of papers. You can add papers from this section.\
 **displayName**: In-game display name of paper item. It can be colored.\
 **lores**: List of lores. They are paper descriptions. It can be colored.\

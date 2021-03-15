@@ -18,7 +18,7 @@ papers:
     lores:
       - '&eHeal yourself!'
     commands:
-      - heal {sender}
+      - heal {player}
 ```
 
 ### Parameters
@@ -32,4 +32,4 @@ papers:
 **removeAfterUse**: Deletes paper from inventory when it used. (You can give "true" or "false")
 
 ### Placeholders
-**{sender}** -> Player who interacts with paper.
+**{player}** -> Player who interacts with paper.

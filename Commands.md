@@ -1,6 +1,6 @@
 ### Command List
 
-**Permission**: pipaper.main -> Allows main PiPaper command.
+**Permission**: pipaper.main -> Allows main PiPaper command.\
 **/pipaper** -> Main command. It will be show commands too.\
 **/pipaper list** -> List of all papers.\
 **/pipaper reload** -> Reloads the plugin.\
